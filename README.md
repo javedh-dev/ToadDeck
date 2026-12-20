@@ -1,21 +1,46 @@
-# ToadDeck
-
-**Give your mouse's extra buttons extra jobs on a Mac, with no permissions.** Built for the Portronics Toad; works with any mouse that has a wheel click or thumb buttons.
-
 <p align="center"><img src=".github/assets/icon.png" width="128" alt="ToadDeck icon"></p>
 
-[Download](https://github.com/javedh-dev/ToadDeck/releases/latest) · [Features](#features) · [Install](#install) · [FAQ](#faq)
+<h1 align="center">ToadDeck</h1>
+
+<p align="center"><b>Give your mouse's extra buttons new jobs on a Mac, with no permissions needed.</b><br>
+Built for the Portronics Toad; works with any mouse that has a wheel click or thumb buttons.</p>
+
+<p align="center">
+<a href="https://github.com/javedh-dev/ToadDeck/releases/latest">Download</a> ·
+<a href="#install">Install</a> ·
+<a href="#how-to-use">How to use</a> ·
+<a href="#features">Features</a> ·
+<a href="#faq">FAQ</a>
+</p>
+
+```sh
+brew install --cask javedh-dev/tap/toaddeck
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/main-dark.png">
+  <img src=".github/assets/main-light.png" alt="ToadDeck window: capture space and button list on the left, actions on the right">
+</picture>
+
+## How to use
+
+1. Click in the capture space with the mouse button you want to change.
+2. Choose **Click** or **Double click** for that button.
+3. Pick an action, app, shortcut or link.
+
+To give one app its own setup, use **Add app** at the top.
 
 ## Features
 
 - **No permissions by default.** No Input Monitoring and no network access.
 - **Optional full mode.** Adds keyboard shortcuts, workspaces, minimise/maximise, browsing and editing actions, playback and brightness, and replaces the normal click.
 - **Works with any mouse.** The button list follows the connected mouse.
-- **Click to choose.** Click in the capture space with the button you want, then pick its action.
 - **Actions.** Mission Control, App Exposé, Show Desktop, Apps, last app, hide or quit app, screenshot tools, lock, sleep display, screen saver, volume, or open an app, file or link.
 - **Click and double click.** Each button can do one thing for each. The double-click speed is adjustable in Settings.
 - **Per-app setups.** Give buttons different actions in specific apps.
 - **Menu bar app.** Close the window and your buttons keep working.
+
+<p align="center"><img src=".github/assets/settings.png" width="800" alt="ToadDeck settings: general, double-click speed, full mode and connected mice"></p>
 
 ## Install
 
