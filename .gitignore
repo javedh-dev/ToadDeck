@@ -1,0 +1,8 @@
+.build/
+build/
+dist/
+*.xcodeproj
+.DS_Store
+*.p12
+*.pem
+docs/design/probe-output.txt
