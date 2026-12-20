@@ -6,6 +6,10 @@
 Built for the Portronics Toad; works with any mouse that has a wheel click or thumb buttons.</p>
 
 <p align="center">
+<a href="https://github.com/sponsors/javedh-dev"><img src="https://img.shields.io/github/sponsors/javedh-dev?label=Sponsor&logo=githubsponsors" alt="Sponsor"></a>
+</p>
+
+<p align="center">
 <a href="https://github.com/javedh-dev/ToadDeck/releases/latest">Download</a> ·
 <a href="#install">Install</a> ·
 <a href="#how-to-use">How to use</a> ·
@@ -94,7 +98,8 @@ Sources/ToadDeck/     SwiftUI app: window, capture space, action list, menu bar,
 Tests/                Unit tests (Swift Testing)
 Resources/Info.plist  Bundle info (version and repo are filled in by the build)
 Scripts/              build.sh, make-cert.sh, make-cask.sh
-.github/              workflows (CI, Release), README images
+.github/              workflows (CI, Release, Pages), funding, README images
+site/                 the web page, published with GitHub Pages
 .version              current version
 docs/design/          Early design notes and the hardware probe
 ```
@@ -111,6 +116,10 @@ Releases are built by GitHub Actions. `.version` holds the current version.
 ## How it was made
 
 The code was written with Claude, Anthropic's AI assistant. A human designed the app, steered every change, and tested it on a real mouse.
+
+## Support
+
+If ToadDeck is useful to you, a [sponsorship](https://github.com/sponsors/javedh-dev) helps keep it going.
 
 ## License
 
